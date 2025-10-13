@@ -1,0 +1,16 @@
+@for (container of containers; track container.name) {
+<mat-card class="card" appearance="outlined">
+  <mat-card-header>
+    <div mat-card-avatar class="example-header-image"></div>
+    <mat-card-title>{{ container.name }}</mat-card-title>
+    <mat-card-subtitle>{{ container.image }}</mat-card-subtitle>
+  </mat-card-header>
+  <button style="margin-left: auto" matIconButton [matMenuTriggerFor]="menu">
+    <mat-icon>more_vert</mat-icon>
+  </button>
+  <mat-menu #menu="matMenu">
+    <button mat-menu-item>Tags</button>
+    <button mat-menu-item>Env params</button>
+  </mat-menu>
+</mat-card>
+}
