@@ -9,6 +9,7 @@ import {MatButtonModule} from '@angular/material/button';
 import {MatCardModule} from '@angular/material/card';
 import { MatIconModule } from '@angular/material/icon';
 import {MatMenuModule} from '@angular/material/menu';
+import { LucideAngularModule, Play, RotateCcw, Square, Terminal, EllipsisVertical    } from 'lucide-angular';
 
 @NgModule({
   declarations: [
@@ -22,7 +23,8 @@ import {MatMenuModule} from '@angular/material/menu';
     MatButtonModule,
     MatCardModule,
     MatIconModule,
-    MatMenuModule
+    MatMenuModule,
+    LucideAngularModule.pick({ Play, RotateCcw, Square, Terminal, EllipsisVertical     })
   ],
   providers: [
     provideBrowserGlobalErrorListeners()

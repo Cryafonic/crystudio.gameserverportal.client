@@ -3,14 +3,20 @@
   <mat-card-header>
     <div mat-card-avatar class="example-header-image"></div>
     <mat-card-title>{{ container.name }}</mat-card-title>
-    <mat-card-subtitle>{{ container.image }}</mat-card-subtitle>
+    <mat-card-subtitle style="color: white">{{ container.image }}</mat-card-subtitle>
   </mat-card-header>
-  <button style="margin-left: auto" matIconButton [matMenuTriggerFor]="menu">
-    <mat-icon>more_vert</mat-icon>
-  </button>
-  <mat-menu #menu="matMenu">
-    <button mat-menu-item>Tags</button>
-    <button mat-menu-item>Env params</button>
-  </mat-menu>
+  <div class="container-icons">
+    <lucide-icon name="play" class="mouse"></lucide-icon>
+    <lucide-icon name="rotate-ccw" class="mouse"></lucide-icon>
+    <lucide-icon name="square" class="mouse"></lucide-icon>
+    <lucide-icon name="terminal" class="mouse"></lucide-icon>
+    <button matIconButton [matMenuTriggerFor]="menu">
+      <lucide-icon name="ellipsis-vertical" style="color: white"></lucide-icon>
+    </button>
+    <mat-menu #menu="matMenu">
+      <button mat-menu-item>Tags</button>
+      <button mat-menu-item>Env params</button>
+    </mat-menu>
+  </div>
 </mat-card>
 }

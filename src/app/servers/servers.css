@@ -4,8 +4,75 @@
     margin: 5px;
     padding: 10px;
     align-items: center;
+    background-color: #355159;
+    color: white;
 }
 
 .example-header-image {
   background-color: green;
+}
+
+.mouse {
+  cursor: pointer;
+}
+
+.container-icons {
+  margin-left: auto;
+}
+
+/* action buttons */
+
+::ng-deep [name="play"] .lucide {
+  border: 1px solid black;
+  padding: 5px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  background-color: #4c6b75;
+}
+
+::ng-deep [name="rotate-ccw"] .lucide {
+  border: 1px solid black;
+  padding: 5px;
+  background-color: #4c6b75;
+}
+
+::ng-deep [name="square"] .lucide {
+  border: 1px solid black;
+  padding: 5px;
+  background-color: #4c6b75;
+}
+
+::ng-deep [name="terminal"] .lucide {
+  border: 1px solid black;
+  padding: 5px;
+  background-color: #4c6b75;
+}
+
+::ng-deep [name="ellipsis-vertical"] .lucide {
+  border: 1px solid black;
+  border-left: 5px solid black;
+  padding: 5px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  background-color: #4c6b75;
+}
+
+/* action button hover */
+
+::ng-deep [name="play"] .lucide:hover,
+::ng-deep [name="rotate-ccw"] .lucide:hover,
+::ng-deep [name="square"] .lucide:hover,
+::ng-deep [name="terminal"] .lucide:hover,
+::ng-deep [name="ellipsis-vertical"] .lucide:hover {
+  background-color: #1c353d;
+}
+
+
+.mat-mdc-icon-button {
+  padding: 0px;
+  margin: 0px;
+}
+
+.mat-mdc-icon-button > span {
+  display: none !important;
 }
